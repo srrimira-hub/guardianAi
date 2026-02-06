@@ -1,0 +1,8 @@
+{
+  "name": "Guardian AI: Cyber-Safety Intelligence",
+  "description": "A powerful real-time cyber-bullying protection and emotional support platform featuring message interception, age-adaptive moderation, and a compassionate AI guardian.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
